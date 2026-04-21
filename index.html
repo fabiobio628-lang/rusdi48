@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peringatan Sistem</title>
+  <script>
+    function prankAlert() {
+      while (true) {
+        alert("⚠ AKUN ANDA TELAH TERKUNCI!\n\nTerdeteksi aktivitas mencurigakan.\nSilakan hubungi admin sekarang!");
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    h1 {
+      color: red;
+      font-size: 30px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: red;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>⚠ PERINGATAN SISTEM ⚠</h1>
+  <p>Akun Anda terdeteksi melanggar sistem keamanan.</p>
+  <p>Status: TERKUNCI SEMENTARA</p>
+
+  <button onclick="prankAlert()">
+    OKE
+  </button>
+
+</body>
+</html>
